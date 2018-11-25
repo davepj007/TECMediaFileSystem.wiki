@@ -59,6 +59,91 @@
 ***
 # Descomposición de cada user story en tareas:
 
+* Como programador quiero tener 4 clientes (nodos) conectados al servidor
+
+Tareas:
+
+Crear los Disk Nodos
+
+Conectar más de un Disk Nodo
+
+* Como programador quiero que los nodos almacenen la información de los clientes
+
+Tareas:
+
+Almacenar información de los clientes 
+
+* Como programador quiero que los nodos tengan una IP
+
+Tareas:
+
+Asignar un IP diferente a cada cliente 
+
+* Como programador quiero que los nodos tengan un path
+
+Tareas:
+
+Asignar un path diferente a cada cliente para almacenar la información y archivos
+
+* Como programador quiero que los nodos tengan el mismo tamaño al igual que sus bloques
+
+Tareas:
+
+Asignar un tamaño predefinido a cada nodo y establecer un sistema de bloques de igual tamaño
+
+* Como programador quiero que el conjunto de clientes funcionen como un raid 5
+
+Tareas:
+
+Recrear un sistema de discos raid 5 en los 4 nodos conectados 
+
+* Como programador quiero poder gestionar los vídeos
+
+Tareas:
+
+Crear un sistema de división de vídeos
+
+Crear un sistema de unión de vídeos  
+
+Almacenar la meta data de los vídeos 
+
+* Como programador quiero poder cargar los vídeos aun si un disco falla 
+
+Tareas:
+
+Crear un sistema de calculo de paridad que tenga tolerancia a fallos
+
+* Como programador quiero que los vídeos se transmitan por medio de streaming
+
+Tareas:
+
+Crear un sistema de streaming de vídeos
+
+* Como programador quiero tener control de la reproducción del vídeo
+
+Tareas:
+
+Poder reproducir vídeo
+
+Poder pausar vídeo
+
+Poder adelantar vídeo
+
+Poder retrasar vídeo
+
+* Como programador quiero tener una comunicación Json
+
+Tareas:
+
+Comunicación que permita modificar meta data 
+
+Comunicación que permita agregar un nuevo vídeo
+
+Comunicación que permita eliminar un vídeo
+
+Comunicación que permita buscar vídeo por meta data 
+
+
 
 ***
 # Asignación de tareas a cada miembro del equipo.
