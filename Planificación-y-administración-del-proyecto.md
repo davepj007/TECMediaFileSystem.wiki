@@ -148,3 +148,88 @@ Comunicación que permita buscar vídeo por meta data
 ***
 # Asignación de tareas a cada miembro del equipo.
 
+* Crear los Disk Nodos
+
+Encargado: David 
+
+* Conectar más de un Disk Nodo
+
+Encargado: David 
+
+* Almacenar información de los clientes
+
+Encargado: Pablo 
+
+* Asignar un IP diferente a cada cliente
+
+Encargado: David 
+
+* Asignar un path diferente a cada cliente para almacenar la información y archivos
+
+Encargado: David 
+
+* Asignar un tamaño predefinido a cada nodo y establecer un sistema de bloques de igual tamaño
+
+Encargado: Pablo 
+
+* Recrear un sistema de discos raid 5 en los 4 nodos conectados
+
+Encargado: Pablo 
+
+* Crear un sistema de división de vídeos
+
+Encargado: David 
+
+* Crear un sistema de unión de vídeos
+
+Encargado: David 
+
+* Almacenar la meta data de los vídeos
+
+Encargado: Pablo 
+
+* Crear un sistema de calculo de paridad que tenga tolerancia a fallos
+
+Encargado: David 
+
+* Crear un sistema de streaming de vídeos
+
+Encargado: David 
+
+* Poder reproducir vídeo
+
+Encargado: Samuel 
+
+* Poder pausar vídeo
+
+Encargado: Samuel
+
+* Poder adelantar vídeo
+
+Encargado: Samuel 
+
+* Poder retrasar vídeo
+
+Encargado: Samuel 
+
+* Comunicación que permita modificar meta data
+
+Encargado: Pablo 
+
+
+* Comunicación que permita agregar un nuevo vídeo
+
+Encargado: David 
+
+
+* Comunicación que permita eliminar un vídeo
+
+Encargado: David 
+
+
+* Comunicación que permita buscar vídeo por meta data
+
+Encargado: Pablo 
+
+
+
