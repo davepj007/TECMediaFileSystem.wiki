@@ -54,7 +54,7 @@
 
 ***
 # Plan de iteraciones:
-
+![](https://github.com/davepj007/TECMediaFileSystem/blob/master/Plan%20de%20iteraciones.jpeg)
 
 ***
 # Descomposición de cada user story en tareas:
